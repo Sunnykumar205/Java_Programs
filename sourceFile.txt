@@ -1,0 +1,2 @@
+This is my first java program to create a file
+this is going to be my first step for java learning

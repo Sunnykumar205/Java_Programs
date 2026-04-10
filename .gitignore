@@ -1,0 +1,19 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore logs
+*.log
+
+# Ignore IDE files
+.idea/
+*.iml
+
+# Ignore build folders
+target/
+bin/
+out/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
